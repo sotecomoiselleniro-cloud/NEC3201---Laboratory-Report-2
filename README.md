@@ -355,7 +355,6 @@ PCM Decoding is the inverse process of encoding, where a received digital bitstr
 * **Reconstruction Filter Significance:** I realized that the "staircase" signal is not the final result; the LPF is mandatory to convert discrete steps into a smooth, continuous analog signal.
 * **PCM Pipeline:** I now understand the full end-to-end process: Sampling $\rightarrow$ Quantizing $\rightarrow$ Encoding $\rightarrow$ Decoding $\rightarrow$ Smoothing. This is the fundamental cycle for high-quality digital audio transmission.
 </details>
----
 
 <details>
 <summary><b>📍 EXP 14: Bandwidth Limiting and Restoring Digital Signals</b></summary>
@@ -414,6 +413,6 @@ In real-world communication systems, signal transmission paths (such as copper w
 * **Signal Regeneration:** I realized that digital systems are inherently more robust than analog ones because we can "re-make" the signal at any point in the path using a simple comparator.
 * **Practical Design:** I gained insight into why communication hardware must be designed with careful consideration of the trade-off between channel capacity (bandwidth) and the error rate of the received data.
 </details>
----
+
 
 **End of Lab Manual Compilation**
