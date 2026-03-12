@@ -1,4 +1,4 @@
-# 📚 Communications Lab: Experiments 9 – 13
+# 📚 Communications Lab: Experiments 9 – 14
 **Course:** Communications 2 Laboratory  
 **Status:** Compilation Complete  
 
@@ -354,6 +354,65 @@ PCM Decoding is the inverse process of encoding, where a received digital bitstr
 * **DAC Functionality:** I learned that a Digital-to-Analog Converter (DAC) is essentially a sample-and-hold circuit that generates voltage steps based on binary input values.
 * **Reconstruction Filter Significance:** I realized that the "staircase" signal is not the final result; the LPF is mandatory to convert discrete steps into a smooth, continuous analog signal.
 * **PCM Pipeline:** I now understand the full end-to-end process: Sampling $\rightarrow$ Quantizing $\rightarrow$ Encoding $\rightarrow$ Decoding $\rightarrow$ Smoothing. This is the fundamental cycle for high-quality digital audio transmission.
+</details>
+---
+
+<details>
+<summary><b>📍 EXP 14: Bandwidth Limiting and Restoring Digital Signals</b></summary>
+
+### 1. Introduction
+In real-world communication systems, signal transmission paths (such as copper wires or fiber optics) possess finite bandwidth, which inevitably acts as a low-pass filter on transmitted data. Bandwidth limiting causes signal dispersion, leading to Inter-Symbol Interference (ISI) and the rounding of pulse edges, which can result in bit errors. This experiment explores how these limitations affect digital signals—specifically PCM data—and introduces regeneration techniques used to restore the signal's original square-edge characteristics, ensuring reliable data recovery.
+
+### 2. Equipment Requirements
+* **Emona Telecoms-Trainer 101** (plus power jack)
+* **Dual Channel 20MHz Oscilloscope**
+* **2x Emona Telecoms-Trainer 101 Oscilloscope Leads**
+* **Assorted Emona Telecoms-Trainer 101 Patch Leads**
+* **1x Set of Headphones (Stereo)**
+---
+
+### 3. Procedures
+
+#### **Part A: The effects of bandwidth limiting on PCM decoding**
+1. Pass a PCM bitstream through a **Variable Bandwidth Filter** module.
+2. Observe the decoding output while gradually reducing the filter's bandwidth.
+3. Note the point where signal degradation causes the decoder to produce incorrect analog output.
+
+><img width="946" height="709" alt="Part A (1)" src="https://github.com/user-attachments/assets/21c5e3a3-d3cf-4ad0-b0d9-b2ed445b6982" />
+
+---
+
+#### **Part B: The effects of bandwidth limiting on a digital's signal shape**
+1. Generate a high-speed digital pulse train (or square wave).
+2. Observe the transition from sharp "square" edges to "rounded" edges as the signal passes through a bandwidth-limiting filter.
+3. Measure the rise and fall times to quantify the severity of the distortion.
+
+><img width="945" height="708" alt="Part B" src="https://github.com/user-attachments/assets/3d623074-2016-4f25-bc87-60610b0f7513" />
+
+---
+
+#### **Part C: Restoring Digital Signals**
+1. Route the "rounded" (bandwidth-limited) pulse train into a **Comparator** or **Regenerator** circuit.
+2. Adjust the threshold level to clean up the signal edges.
+3. Compare the restored square-wave output to the original input pulse train to verify that the signal integrity has been recovered.
+
+><img width="943" height="707" alt="Part C" src="https://github.com/user-attachments/assets/5ddb2471-8c90-427e-a457-ca86e6f90e8c" />
+><img width="948" height="708" alt="Part C (2)" src="https://github.com/user-attachments/assets/f55f578f-e899-4d9c-aa6d-f93f7c4c10e0" />
+
+---
+
+### 4. Summary, Results, and Learnings
+
+#### **Summary & Results**
+* **Observations:**
+*    * **Degradation:** Bandwidth limiting effectively rounded off the sharp transitions of digital bits, which, if left uncorrected, leads to severe bit errors.
+    * **Restoration:** The regenerator/comparator successfully "sharpened" the signal by mapping the rounded inputs back to defined binary thresholds.
+* **Result:** Successfully demonstrated that signal quality can be recovered even after severe transmission-induced distortion.
+
+#### **Key Learnings**
+* **ISI Awareness:** I learned that bandwidth is the fundamental enemy of high-speed digital signals; limited bandwidth spreads pulses in time, causing them to interfere with adjacent bits (ISI).
+* **Signal Regeneration:** I realized that digital systems are inherently more robust than analog ones because we can "re-make" the signal at any point in the path using a simple comparator.
+* **Practical Design:** I gained insight into why communication hardware must be designed with careful consideration of the trade-off between channel capacity (bandwidth) and the error rate of the received data.
 </details>
 ---
 
