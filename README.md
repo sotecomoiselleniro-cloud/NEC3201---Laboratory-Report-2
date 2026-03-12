@@ -310,7 +310,8 @@ PCM Decoding is the inverse process of encoding, where a received digital bitstr
 1. Connect a message source to the **PCM Encoder** input.
 2. Ensure the sampling clock and quantization levels are correctly set to generate a valid serial bitstream.
 
-><img width="946" height="712" alt="Part A" src="https://github.com/user-attachments/assets/e9edf29e-1b70-42fc-bf2b-8946bfd84e86" />
+><img width="953" height="789" alt="Exp13_A" src="https://github.com/user-attachments/assets/83fbb462-b373-4c49-8641-8bb2a089c9ff" />
+
 
 ---
 
@@ -318,8 +319,8 @@ PCM Decoding is the inverse process of encoding, where a received digital bitstr
 1. Route the serial PCM bitstream from the encoder directly to the **PCM Decoder** module.
 2. Observe the decoder's DAC output on the oscilloscope, noting the characteristic "staircase" signal.
 
-><img width="946" height="711" alt="Part B no 16" src="https://github.com/user-attachments/assets/c1393dc4-e17b-4581-bf14-2c85f2f4ad37" />
-><img width="946" height="712" alt="Part B no 25" src="https://github.com/user-attachments/assets/9524ffa0-56dd-4de8-8ce1-ec7319ae7d5a" />
+><img width="957" height="786" alt="Exp13_B" src="https://github.com/user-attachments/assets/55fa0020-63cd-4d92-b9e0-a86301d79028" />
+
 
 ---
 
@@ -329,16 +330,12 @@ PCM Decoding is the inverse process of encoding, where a received digital bitstr
 3. Pass the signal through the decoder and listen to the output using the **Stereo Headphones**.
 4. Evaluate the audio quality compared to the original input.
 
-><img width="946" height="708" alt="Part C (no speech)" src="https://github.com/user-attachments/assets/046cc62d-ddfb-4a8b-8438-f3e06e481c58" />
-
----
-
 #### **Part D: Recovering the message**
 1. Patch the "staircase" output from the decoder into a **Low-Pass Filter (LPF)**.
 2. Gradually adjust the LPF cutoff frequency to smooth the signal.
 3. Observe the transition from the discrete-step output to a reconstructed analog waveform.
 
-><img width="946" height="706" alt="Part D" src="https://github.com/user-attachments/assets/95843255-d5a0-4429-a1c2-521b96a6450b" />
+><img width="954" height="790" alt="Exp13_D" src="https://github.com/user-attachments/assets/300083bf-f004-4d5b-9819-5687dba323eb" />
 
 ---
 
@@ -377,7 +374,8 @@ In real-world communication systems, signal transmission paths (such as copper w
 2. Observe the decoding output while gradually reducing the filter's bandwidth.
 3. Note the point where signal degradation causes the decoder to produce incorrect analog output.
 
-><img width="946" height="709" alt="Part A (1)" src="https://github.com/user-attachments/assets/21c5e3a3-d3cf-4ad0-b0d9-b2ed445b6982" />
+><img width="954" height="787" alt="Exp14_A_step13" src="https://github.com/user-attachments/assets/8664e5f0-edc8-458f-8818-adac27675591" />
+
 
 ---
 
@@ -386,7 +384,11 @@ In real-world communication systems, signal transmission paths (such as copper w
 2. Observe the transition from sharp "square" edges to "rounded" edges as the signal passes through a bandwidth-limiting filter.
 3. Measure the rise and fall times to quantify the severity of the distortion.
 
-><img width="945" height="708" alt="Part B" src="https://github.com/user-attachments/assets/3d623074-2016-4f25-bc87-60610b0f7513" />
+><img width="954" height="788" alt="Exp14_B_step25" src="https://github.com/user-attachments/assets/0a56f685-0dbe-4583-a6e6-3488add89767" />
+
+><img width="955" height="790" alt="Exp14_B_step29" src="https://github.com/user-attachments/assets/395748b2-49a2-4b6a-ad03-88dbf77a5eaa" />
+
+><img width="956" height="789" alt="Exp14_B_step31" src="https://github.com/user-attachments/assets/41d72a0e-6cf3-45cf-9707-447daa8320f8" />
 
 ---
 
@@ -395,8 +397,9 @@ In real-world communication systems, signal transmission paths (such as copper w
 2. Adjust the threshold level to clean up the signal edges.
 3. Compare the restored square-wave output to the original input pulse train to verify that the signal integrity has been recovered.
 
-><img width="943" height="707" alt="Part C" src="https://github.com/user-attachments/assets/5ddb2471-8c90-427e-a457-ca86e6f90e8c" />
-><img width="948" height="708" alt="Part C (2)" src="https://github.com/user-attachments/assets/f55f578f-e899-4d9c-aa6d-f93f7c4c10e0" />
+><img width="957" height="786" alt="Exp14_C_step36" src="https://github.com/user-attachments/assets/0fc4241e-8818-45ff-890c-06bf5bb54a27" />
+
+><img width="956" height="789" alt="Exp14_C_step40" src="https://github.com/user-attachments/assets/2e7e350c-a6d9-405a-aed5-e513807e0c5f" />
 
 ---
 
